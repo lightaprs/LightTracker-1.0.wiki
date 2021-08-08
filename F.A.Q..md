@@ -5,11 +5,11 @@
 **A.** Not exactly. LightTracker is also designed and developed for the same goal which is to track airborne or lightweight/small assets.
 LightAPRS uses amateur radio bands which requires an amateur radio license but LightTracker uses ISM bands which does not require any license to operate. 
 
-All Basic Differences:
+Basic differences between LightAPRS and LightTracker:
 - LightTracker is lighter and smaller. (~3 grams lighter than LightAPRS)
-- LightTracker has a LoRa/LoRaWAN radio module supporting 850~930MHz frequency bands (No APRS nor WSPR support)
-- LightTracker's LoRa/LoRaWan radio module is a transceiver (TX and RX) LightAPRS only transmits (TX)
-- LightTracker has a faster CPU (Flash & Ram doubled)
+- LightTracker has a LoRa/LoRaWAN radio module supporting 850~930MHz frequency bands (but no APRS nor WSPR support)
+- LightTracker's LoRa/LoRaWan radio module is a transceiver (TX and RX) but LightAPRS only transmits (TX)
+- LightTracker has a faster CPU and Flash/Ram doubled
 - LightTracker has a an additional sensor (Tilt compensated compass and 3 axis accelerometer)
 - LightTracker does not need CH3G0G driver for USB serial port.
 - LightTracker does not need to configure Board Manager (such as MightyCore) for Arduino.
