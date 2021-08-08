@@ -31,3 +31,7 @@ But if you have two module and if they are close to each other, you don't need L
 If you attach an OLED display to reciever (RX) you can display trackers data on your reciever device.
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
+
+**Q. I can afford only one module so I want to use LoRaWAN networks, do I have to purchase and setup a LoRaWAN Gateway/Hotspot ?**
+
+**A.** It depends on your location. But if you prefer [Helium](https://www.helium.com/) network, most likely someone already setup a hotspot in your neighbourhood. Check out https://explorer.helium.com for hotspots in your area. If there are some hotspots around, you don't need to setup a gateway/hotspot.
