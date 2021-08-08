@@ -15,7 +15,7 @@ All Basic Differences:
 - LightTracker does not need to configure Board Manager (such as MightyCore) for Arduino.
 - LightTracker has a better regulator (wider input voltage range) 
 
-![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-radio-module.jpg?w=600)
+![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-radio-module-small.jpg)
 
 
 **Q. For tracking a pico ballon, using amateur radio frequencies is not the only option ?
