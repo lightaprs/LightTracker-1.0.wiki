@@ -1,8 +1,8 @@
 ## FAQ
 
-**Q. Is LightTracker upgraded version of [LightAPRS Tracker](https://github.com/lightaprs/LightAPRS-1.0)? **
+**Q. Is LightTracker upgraded version of [LightAPRS Tracker](https://github.com/lightaprs/LightAPRS-1.0)?**
 
-A. Not exactly. LightTracker is also designed and developed for the same goal which is to track airborne or lightweight/small assets.
+**A.** Not exactly. LightTracker is also designed and developed for the same goal which is to track airborne or lightweight/small assets.
 LightAPRS uses amateur radio bands which requires an amateur radio license but LightTracker uses ISM bands which does not require any license to operate. 
 
 All Basic Differences:
@@ -18,12 +18,16 @@ All Basic Differences:
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-radio-module-small.jpg)
 
 
-**Q. For tracking a pico ballon, using amateur radio frequencies is not the only option ?
-A. Not anymore. Thanks to public LoRaWAN networks such as [TTN](https://www.thethingsnetwork.org/) (The Things Network) and [Helium.com](https://www.helium.com/)   
+**Q. For tracking a pico ballon, using amateur radio frequencies is not the only option ?**
+
+**A.** Not anymore. Thanks to public LoRaWAN networks such as [TTN](https://www.thethingsnetwork.org/) (The Things Network) and [Helium.com](https://www.helium.com/)   
 
 (Also if you have an HAM license, check out our APRS Tracker : https://github.com/lightaprs/LightAPRS-1.0)
 
-**Q. Do I have to use LoRaWAN networks ?
-A. If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks (actually their gateways/hotspots) 
+**Q. Do I have to use LoRaWAN networks ?**
+
+**A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks (actually their gateways/hotspots) 
 But if you have two module and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as reciever (RX)
 If you attach an OLED display to reciever (RX) you can display trackers data on your reciever device.
+
+![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
