@@ -38,6 +38,11 @@ LoRaWAN is suitable for transmitting small size payloads (like sensor data) over
 Check out TTN's "["What are LoRa and LoRaWAN"](https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/)" page for more info in plain english :) https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/
 
 ![](https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/bandwidth-vs-range.png)
+For more detailed info, please check out following links:
+
+https://lora-alliance.org/about-lorawan/
+https://www.youtube.com/watch?v=hMOwbNUpDQA (LoRa / LoRaWAN De-Mystified / Tutorial)
+https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaWAN tutorials)
 
 **Q. I can afford only one module so I want to use LoRaWAN networks, do I have to purchase and setup a LoRaWAN Gateway/Hotspot ?**
 
