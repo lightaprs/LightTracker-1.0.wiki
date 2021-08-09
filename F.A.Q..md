@@ -27,6 +27,12 @@ Basic differences between LightAPRS and LightTracker:
 
 **A.** Yes it's. LightTracker's LoRa radio module supports 850MHz to 930MHz and software (open source) automatically change LoRaWAN region settings based on GPS location.
 
+![](https://picoballoonist.files.wordpress.com/2021/07/lorawan-light-tracker-test.jpeg?w=600)
+
+**Q. What about power consumption?**
+
+**A.** Very very low. Since LoRa modules TX powers are limited (max power 22 dBm) by law/regulations, our module draw very little current even transmitting (~110 mA) So a small (5 V, 50 mA) solar panel and two serial connected supercaps (3V, 3.3F) enough to power it.
+
 **Q. What are LoRa and LoRaWAN?**
 
 **A.** LoRa is a wireless modulation technique derived from Chirp Spread Spectrum (CSS) technology. It encodes information on radio waves using chirp pulses - similar to the way dolphins and bats communicate! LoRa modulated transmission is robust against disturbances and can be received across great distances.
