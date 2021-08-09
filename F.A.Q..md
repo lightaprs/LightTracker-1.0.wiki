@@ -17,12 +17,31 @@ Basic differences between LightAPRS and LightTracker:
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-radio-module-small.jpg)
 
-
 **Q. For tracking a pico ballon, using amateur radio frequencies is not the only option ?**
 
 **A.** Not anymore. Thanks to public LoRaWAN networks such as [TTN](https://www.thethingsnetwork.org/) (The Things Network) and [Helium.com](https://www.helium.com/)   
 
 (Also if you have an HAM license, check out our APRS Tracker : https://github.com/lightaprs/LightAPRS-1.0)
+
+**Q. Is LightTracker frequency agile like LightAPRS ?**
+
+**A.** Yes it's. LightTracker's LoRa radio module supports 850MHz to 930MHz and software (open source) automatically change LoRaWAN region settings based on GPS location.
+
+**Q. What are LoRa and LoRaWAN?**
+
+**A.** LoRa is a wireless modulation technique derived from Chirp Spread Spectrum (CSS) technology. It encodes information on radio waves using chirp pulses - similar to the way dolphins and bats communicate! LoRa modulated transmission is robust against disturbances and can be received across great distances.
+
+LoRaWAN is a Media Access Control (MAC) layer protocol built on top of LoRa modulation. It is a software layer which defines how devices use the LoRa hardware, for example when they transmit, and the format of messages.
+
+LoRaWAN is suitable for transmitting small size payloads (like sensor data) over long distances. LoRa modulation provides a significantly greater communication range with low bandwidths than other competing wireless data transmission technologies. The following figure shows some access technologies that can be used for wireless data transmission and their expected transmission ranges vs. bandwidth.
+
+Check out TTN's "["What are LoRa and LoRaWAN"](https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/)" page for more info in plain english :) https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/
+
+![](https://www.thethingsnetwork.org/docs/lorawan/what-is-lorawan/bandwidth-vs-range.png)
+
+**Q. I can afford only one module so I want to use LoRaWAN networks, do I have to purchase and setup a LoRaWAN Gateway/Hotspot ?**
+
+**A.** It depends on your location. But if you prefer [Helium](https://www.helium.com/) network, most likely someone already setup a hotspot in your neighbourhood. Check out https://explorer.helium.com for hotspots in your area. If there are some hotspots around, you don't need to setup a gateway/hotspot.
 
 **Q. Do I have to use LoRaWAN networks ?**
 
@@ -32,6 +51,4 @@ If you attach an OLED display to reciever (RX) you can display trackers data on 
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
 
-**Q. I can afford only one module so I want to use LoRaWAN networks, do I have to purchase and setup a LoRaWAN Gateway/Hotspot ?**
 
-**A.** It depends on your location. But if you prefer [Helium](https://www.helium.com/) network, most likely someone already setup a hotspot in your neighbourhood. Check out https://explorer.helium.com for hotspots in your area. If there are some hotspots around, you don't need to setup a gateway/hotspot.
