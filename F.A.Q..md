@@ -45,7 +45,7 @@ Check out TTN's "["What are LoRa and LoRaWAN"](https://www.thethingsnetwork.org/
 
 **Q. Do I have to use LoRaWAN networks ?**
 
-**A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks (actually their gateways/hotspots) 
+**A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks. 
 But if you have two module and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as reciever (RX)
 If you attach an OLED display to reciever (RX) you can display trackers data on your reciever device.
 
