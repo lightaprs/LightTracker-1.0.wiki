@@ -40,8 +40,20 @@ Default order is "msb", but it should be "lsb" so click both of them.
 
 ![image](https://user-images.githubusercontent.com/48382675/128846917-06cb9ba5-2f8c-4606-8de5-96b5240e0c7c.png)
 
-Finally all EUIs/key are in correct style and order and ready to copy as follows:
+Then style click on the style formatter button for App Key too as follows:
 
-![image](https://user-images.githubusercontent.com/48382675/128848355-0d84235c-a5cc-42b3-b160-0097262b0eb9.png)
+![image](https://user-images.githubusercontent.com/48382675/128927606-b5209ee6-5aaa-48d5-a78c-8be29aec7d5d.png)
+
+**4)** Finally all EUIs/key are in correct style and order and ready to copy as follows:
+
+![image](https://user-images.githubusercontent.com/48382675/128929059-71522265-c52f-415e-8a73-83d1c63f9f72.png)
 
 In next section, we are going to copy these keys one by one paste them in the code.
+
+# Copy & Paste the EUIs and App Key
+
+**1)** Open your sketch file and find the lines containing DEVEUI, APPEUI and APPKEY variables as follows and then paste the values copied from Helium Console as we described above.
+
+![image](https://user-images.githubusercontent.com/48382675/128934134-4fdc394f-9c92-4252-bd45-16c79bbd6aab.png)
+
+2) Your sketch file is now ready to compile and upload to your device.
