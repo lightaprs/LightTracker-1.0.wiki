@@ -60,10 +60,10 @@ In next section, we are going to copy these keys one by one paste them in the co
 
 # Testing Device
 
-_**IMPORTANT NOTE:** To acquire a GPS fix, please run following tests outdoor. Since our module has a builtin passive GPS antenna, it's unlikely acquire a GPS fix indoor. Outdoor testing is also good for LoRaWAN communication if you don't have any hotspots or gateway at your location._
+_**IMPORTANT NOTE:** To acquire a GPS fix, please run your tests outdoor. Since our module has a builtin passive GPS antenna, it's unlikely acquire a GPS fix indoor. Outdoor testing is also good for LoRaWAN communication if you don't have any hotspots or gateway at your location._
 
 Since you have uploaded sketch file to your device, you should see "**Join Request**" or "**Uplink**" data in "Event Log" section of your device screen (scroll down to end of the page) as follows:
 
 ![image](https://user-images.githubusercontent.com/48382675/129443442-61cd4f90-576f-4967-879e-d8e0680a552d.png)
 
-If you think you have done everything right yet no data in your event log, please do not hesitate to contact us via support@lightaprs.com 
+If you think you have done everything right, yet no data in your event log, please do not hesitate to contact us via support@lightaprs.com 
