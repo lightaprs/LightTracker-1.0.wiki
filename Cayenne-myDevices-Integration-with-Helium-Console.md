@@ -40,7 +40,7 @@ But to enter "DevEUI", you need Helium Console. So in a new tab log in to [http:
 
 ![image](https://user-images.githubusercontent.com/48382675/129475051-322e8b23-0356-4a58-a1b7-3633da5d3277.png)
 
-# Integration
+# Integrations
 
 **1)** Your device added, but too see data on your Cayenne Dashboard, we have to complete another step on Helium Console, so switch back to Helium Console one more time and click on the "Integration" and then "Add new Integration" button as follows:
 
@@ -53,6 +53,28 @@ But to enter "DevEUI", you need Helium Console. So in a new tab log in to [http:
 **3)** A final step for this menu; Enter a name for integration (for example: Cayenne) and click on the "Add Integration" button as follows:
 
 ![image](https://user-images.githubusercontent.com/48382675/130356935-f07de5ca-0bda-4b57-a96d-f5e15ad89c8d.png)
+
+Integration is ready and leave the "Integration Details" page as is. Yo don't need to enter or update anything on this page.
+
+# Flows
+
+**1)** myDevices Cayenne integration is completed but you have not chosen which devices data should flow thru Cayenne yet. So there is one more final step to complete. First click on the "Flows" and then "Nodes +" as follows:
+
+![image](https://user-images.githubusercontent.com/48382675/130361453-0f1a4b73-c2d0-4b57-b752-e899ffe24fdb.png)
+
+**2)** Select "Devices" and drag your device to empty part of the screen a follows: 
+
+![image](https://user-images.githubusercontent.com/48382675/130361707-cdae2210-934e-41d5-8f3a-c1a5053c2f13.png)
+
+**3)** Then select "Integrations" and drag&drop "Cayenne" next to your device as follows:
+
+![image](https://user-images.githubusercontent.com/48382675/130361947-78609c9d-045a-4c00-be47-f1f29b84774e.png)
+
+**4)** Finally connect the dots betwen your device and "Cayenne" as follows:
+
+![image](https://user-images.githubusercontent.com/48382675/130362136-1e500f71-1894-443c-9211-1d345f2ed374.png)
+
+Now your device data is ready to flow. Power up your device, and first check Helium Console data is incoming integration with myDevices Cayenne is successful, then check you Cayenne Dashboard.
 
 **NOTE:** You can change default device name "Cayenne LPP" or remove device using "Configure" button on top right corner as follows:
 
