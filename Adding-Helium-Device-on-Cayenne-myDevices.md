@@ -42,6 +42,6 @@ But to enter "DevEUI", you need Helium Console. So in a new tab log in to [http:
 
 Your device now registered on Cayenne Dashboard. But your device data is not flowing from Helium Console to Cayenne Dashboard. To achieve this proceed to next tutorial "[Cayenne myDevices Integration with Helium Console](https://github.com/lightaprs/LightTracker-1.0/wiki/Cayenne-myDevices-Integration-with-Helium-Console)"
 
-**NOTE:** You can change default device name "Cayenne LPP" or remove device using "Configure" button on top right corner as follows:
+_**NOTE:** You can change default device name "Cayenne LPP" or remove device using "Configure" button on top right corner as follows:_
 
 ![image](https://user-images.githubusercontent.com/48382675/129475273-c83419c6-6460-4a4a-9a84-2489a64957c8.png)
