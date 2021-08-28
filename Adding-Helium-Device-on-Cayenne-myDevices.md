@@ -1,10 +1,12 @@
-If previous tutorial "[Adding Device on Helium Console](https://github.com/lightaprs/LightTracker-1.0/wiki/Adding-Device-on-Helium-Console)" you have successfully added a new device and seen your data flowing. But your data is not user friendly. Unfortunately Helium Console does not provide such an user interface.
+If previous tutorial "[Cayenne myDevices Integration with Helium Console](https://github.com/lightaprs/LightTracker-1.0/wiki/Cayenne-myDevices-Integration-with-Helium-Console)" you have completed Helium Console - Cayenne myDevices integration.
 
-But don't worry, there are several free IoT services providing nice user interfaces to visualise your device data. One of them is [Cayenne](https://developers.mydevices.com/cayenne/features/) from [myDevices](https://mydevices.com/), is a free, drag and drop IoT project builder, that empowers developers, designers and engineers to quickly prototype and share their connected device projects. Cayenne was designed to help users create Internet of Things prototypes and then bring them to production. It supports hundreds of devices, including everything from popular development boards to professional grade remote sensors. Cayenne offers both a web and mobile based application.
+Maybe you wonder why we need Cayenne ? (our another integration) As you may noticed, your device data on Helium Console is not user friendly and unfortunately Helium Console does not provide an useful user interface for your data.
+
+So we use several free IoT services providing nice user interfaces to visualise our device data. One of them is [Cayenne](https://developers.mydevices.com/cayenne/features/) from [myDevices](https://mydevices.com/), is a free, drag and drop IoT project builder, that empowers developers, designers and engineers to quickly prototype and share their connected device projects. Cayenne was designed to help users create Internet of Things prototypes and then bring them to production. It supports hundreds of devices, including everything from popular development boards to professional grade remote sensors. Cayenne offers both a web and mobile based application.
 
 ![](https://docs.helium.com/img/use-the-network/console/integrations/integrations-mydevices-cayenne-title.png)
 
-So all you need to make an integration to send all your device data to Cayenne in real time. Let's do it step by step :)
+So all you need to make an integration to send all your device data to Cayenne in real time. You have already made the integration, only adding device on Cayenne is left so let's do it step by step :)
 
 # Register or Login
 
@@ -40,7 +42,9 @@ But to enter "DevEUI", you need Helium Console. So in a new tab log in to [http:
 
 ![image](https://user-images.githubusercontent.com/48382675/129475051-322e8b23-0356-4a58-a1b7-3633da5d3277.png)
 
-Your device now registered on Cayenne Dashboard. But your device data is not flowing from Helium Console to Cayenne Dashboard. To achieve this proceed to next tutorial "[Cayenne myDevices Integration with Helium Console](https://github.com/lightaprs/LightTracker-1.0/wiki/Cayenne-myDevices-Integration-with-Helium-Console)"
+Your device now registered on Cayenne Dashboard. Power up your device (wait for GPS fix) and check "**Event Log**" on "[Helium Console](https://console.helium.com/devices)" and make sure there integration with Cayenne is "success" as follows:
+
+![image](https://user-images.githubusercontent.com/48382675/131216635-d8d5848e-61a4-419c-90db-77850d43f5b5.png)
 
 _**NOTE:** You can change default device name "Cayenne LPP" or remove device using "Configure" button on top right corner as follows:_
 
