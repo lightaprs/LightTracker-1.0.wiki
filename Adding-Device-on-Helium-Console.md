@@ -66,4 +66,7 @@ Since you have uploaded sketch file to your device, you should see "**Join Reque
 
 ![image](https://user-images.githubusercontent.com/48382675/129443442-61cd4f90-576f-4967-879e-d8e0680a552d.png)
 
-If you think you have done everything right, yet no data in your event log, please do not hesitate to contact us via support@lightaprs.com 
+Your data is flowing but not user friendly, to visualise your device data, you need an integration. Please proceed to next tutorial: 
+"[Cayenne myDevices Integration with Helium Console](https://github.com/lightaprs/LightTracker-1.0/wiki/Cayenne-myDevices-Integration-with-Helium-Console)"
+
+_**NOTE:** If you think you have done everything right, yet no data in your event log, please do not hesitate to contact us via support@lightaprs.com_
