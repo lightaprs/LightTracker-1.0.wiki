@@ -12,7 +12,7 @@ But some sensor data such as voltage, speed, gps sats, altitude, etc. are not pr
 
 ![image](https://user-images.githubusercontent.com/48382675/131252925-2359c411-3c66-4e5d-84bb-3c28afcc2989.png)
 
-So have to manually update "Widget Name" (or icons) using Settings menu for every widget just for once as follows:
+So you have to manually update widget names (or icons) using "Settings" menu for every widget just for once as follows:
 
 ![image](https://user-images.githubusercontent.com/48382675/131253445-767b22cf-06f6-4322-889b-4d87d05af049.png)
 
