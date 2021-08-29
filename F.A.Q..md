@@ -55,6 +55,10 @@ https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaW
 
 **A.** It depends on your location. But if you prefer [Helium](https://www.helium.com/) network, most likely someone already setup a hotspot in your neighbourhood. Check out https://explorer.helium.com for hotspots in your area. If there are some hotspots around, you don't need to setup a gateway/hotspot.
 
+**Q. Is it free to use LoRaWAN networks ?**
+
+**A.** It depends. If you use public LoRaWAN network such as Helium or TTN, they are free (limited) or almost free. For example if you prefer [Helium](http://console.helium.com) network, they give you 10.000 data credit for free on signup. 25 bytes data transfer consume 1 data credit, so Helium network is almost free for a hobby project.
+
 **Q. Do I have to use LoRaWAN networks ?**
 
 **A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks. 
