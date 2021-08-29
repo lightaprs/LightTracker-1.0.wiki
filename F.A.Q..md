@@ -59,6 +59,8 @@ https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaW
 
 **A.** It depends. If you use public LoRaWAN network such as Helium or TTN, they are free (limited) or almost free. For example if you prefer [Helium](http://console.helium.com) network, they give you 10.000 data credit for free on signup. 25 bytes data transfer consume 1 data credit, so Helium network is almost free for a hobby project.
 
+![image](https://user-images.githubusercontent.com/48382675/131250360-9e2c0814-0594-4bb8-b240-cb57c3db777d.png)
+
 **Q. Do I have to use LoRaWAN networks ?**
 
 **A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks. 
