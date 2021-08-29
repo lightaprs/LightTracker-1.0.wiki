@@ -16,7 +16,7 @@ So you have to manually update widget names (or icons) using "Settings" menu for
 
 ![image](https://user-images.githubusercontent.com/48382675/131253445-767b22cf-06f6-4322-889b-4d87d05af049.png)
 
-Analog Input (3) -> Battery
+Analog Input (3) -> Voltage (Battery)
 
 Digital Input (4) -> Sats
 
