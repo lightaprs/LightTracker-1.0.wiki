@@ -24,7 +24,7 @@ Also you should update all "Digital Input" to see values. For example change "Di
 
 ![image](https://user-images.githubusercontent.com/48382675/131297755-2a9e6e89-8d39-47b1-9d16-b423ac5c1541.png)
 
-And repeat these updates for following types:
+And repeat these updates for all following types:
 
 Analog Input (3) -> Voltage (Battery)
 
