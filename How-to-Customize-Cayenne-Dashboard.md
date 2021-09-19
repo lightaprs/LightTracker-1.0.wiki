@@ -10,7 +10,7 @@ Some data types such as Temperature, Pressure, GPS, Accelerometer, etc. are pre-
 
 But some sensor data such as voltage, speed, gps sats, altitude, etc. are not pre-defined so we send them as "Digital Input" or "Analog Input" types as follows:
 
-![image](https://user-images.githubusercontent.com/48382675/131252925-2359c411-3c66-4e5d-84bb-3c28afcc2989.png)
+![image](https://user-images.githubusercontent.com/48382675/133922423-4e562b18-f3c4-4770-b571-d4f9cbd722bc.png)
 
 So you have to manually update widget names (or icons) using "Settings" menu for every widget just for once as follows:
 
