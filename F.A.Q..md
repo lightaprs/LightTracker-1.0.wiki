@@ -65,8 +65,8 @@ https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaW
 
 **Q. Do I have to use LoRaWAN networks ?**
 
-**A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks. 
-But if you have two modules and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as reciever (RX)
+**A.** If you have only one module or if you want to launch a pico balloon, you should prefer LoRaWAN networks. 
+But if you have two modules and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as receiver (RX)
 If you attach an OLED display to receiver (RX) you can display trackers data on your receiver device.
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
