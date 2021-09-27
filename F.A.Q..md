@@ -48,7 +48,9 @@ Check out TTN's "["What are LoRa and LoRaWAN"](https://www.thethingsnetwork.org/
 For more detailed info, please check out following links:
 
 https://lora-alliance.org/about-lorawan/
+
 https://www.youtube.com/watch?v=hMOwbNUpDQA (LoRa / LoRaWAN De-Mystified / Tutorial)
+
 https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaWAN tutorials)
 
 **Q. I can afford only one module so I want to use LoRaWAN networks, do I have to purchase and setup a LoRaWAN Gateway/Hotspot ?**
@@ -64,8 +66,8 @@ https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaW
 **Q. Do I have to use LoRaWAN networks ?**
 
 **A.** If you have only one module or if you want to launch a pico balloon, you have use LoRaWAN networks. 
-But if you have two module and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as reciever (RX)
-If you attach an OLED display to reciever (RX) you can display trackers data on your reciever device.
+But if you have two modules and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as reciever (RX)
+If you attach an OLED display to receiver (RX) you can display trackers data on your receiver device.
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
 
