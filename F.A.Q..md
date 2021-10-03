@@ -17,11 +17,15 @@ Basic differences between LightAPRS and LightTracker:
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-radio-module-small.jpg)
 
-**Q. For tracking a pico ballon, using amateur radio frequencies is not the only option ?**
+**Q. What is Pico Balloon?**
+
+**A.** A pico balloon is a small beacon tied to a relatively normal balloon filled with helium or hydrogen. The beacon is very light and can contain various sensors measuring basic atmospheric variables – there are no limits to your creativity. The data is obtained by radio transmission using unlicensed or licensed bands. When inflated correctly, the balloon can rise up to 10 kilometers (with party balloons), where it floats and drifts with the air streams. A pico balloon presents a very interesting challenge for makers – be it working with the limited weight, limited power options or radio communication. Join https://groups.io/g/picoballoon mail group to learn more about the pico balloon hobby.
+
+**Q. For tracking a pico ballon around the world, using amateur radio frequencies is not the only option ?**
 
 **A.** Not anymore. Thanks to public LoRaWAN networks such as [TTN](https://www.thethingsnetwork.org/) (The Things Network) and [Helium.com](https://www.helium.com/)   
 
-(Also if you have an HAM license, check out our APRS Tracker : https://github.com/lightaprs/LightAPRS-1.0)
+(Also if you have an HAM license, also check out our APRS Tracker : https://github.com/lightaprs/LightAPRS-1.0)
 
 **Q. Is LightTracker frequency agile like LightAPRS ?**
 
@@ -31,7 +35,7 @@ Basic differences between LightAPRS and LightTracker:
 
 **Q. What about power consumption?**
 
-**A.** Very very low. Since LoRa modules TX powers are limited (max power 22 dBm) by law/regulations, our module draw very little current even transmitting (~110 mA) So a small (5 V, 50 mA) solar panel and two serial connected supercaps (3V, 3.3F) enough to power it.
+**A.** Very very low. Since LoRa modules TX powers are limited (max power 22 dBm) by law/regulations, our module draw very little current even transmitting (~110 mA) So a small (5 V, 50 mA) solar panel and two serial connected super caps (3V, 3.3F) enough to power it.
 
 **Q. What are LoRa and LoRaWAN?**
 
@@ -70,5 +74,3 @@ But if you have two modules and if they are close to each other, you don't need 
 If you attach an OLED display to receiver (RX) you can display trackers data on your receiver device.
 
 ![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
-
-
