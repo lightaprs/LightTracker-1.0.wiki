@@ -81,4 +81,8 @@ If you attach an OLED display to receiver (RX) you can display trackers data on 
 
 **Q. Can I attach any display ?**
 
-**A.** Yes but example sketch files optimized for Adafruit_SSD1306 compatible 0.96 (128x64) Inch OLED Display Modules. So if you attach another Arduino compatible displays, you should install their libraries and modify the code accordingly.  
+**A.** Yes but example sketch files optimized for Adafruit_SSD1306 compatible 0.96 (128x64) Inch OLED Display Modules. So if you attach another Arduino compatible displays, you should install their libraries and modify the code accordingly.
+
+Also check out the I2C pin order of the 0.96" Oled Display Modules before purchasing. Pin should be in VCC, GND, SCL and SDA order as follows. Should no start with GND.
+
+![image](https://user-images.githubusercontent.com/48382675/135905307-4e3dacfc-2f86-4bcd-92db-b83c027ece9c.png) 
