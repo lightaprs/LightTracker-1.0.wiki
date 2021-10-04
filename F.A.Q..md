@@ -77,4 +77,8 @@ https://youtu.be/cUhAyyzlv2o?list=PLmL13yqb6OxdeOi97EvI8QeO8o-PqeQ0g (LoRa/LoRaW
 But if you have two modules and if they are close to each other, you don't need LoRaWAN networks. You can use one of the modules as tracker/transmitter (TX) and the other one as receiver (RX)
 If you attach an OLED display to receiver (RX) you can display trackers data on your receiver device.
 
-![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-rx-oled-display-small.jpg)
+![image](https://user-images.githubusercontent.com/48382675/135902503-6077d1e4-2c8f-4144-ab18-1e46850085b2.png)
+
+**Q. Can I attach any display ?**
+
+**A.** Yes but example sketch files optimized for Adafruit_SSD1306 compatible 0.96 (128x64) Inch OLED Display Modules. So if you attach another Arduino compatible displays, you should install their libraries and modify the code accordingly.  
