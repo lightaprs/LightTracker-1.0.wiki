@@ -13,4 +13,4 @@
 
 ### Guides for Sketch Files
 
-* **[lora asset tracker tx](https://github.com/lightaprs/LightTracker-1.0/wiki/lora-asset-tracker-tx.ino-Guide)**
+* **[lora-asset-tracker-tx](https://github.com/lightaprs/LightTracker-1.0/wiki/lora-asset-tracker-tx.ino-Guide)**
