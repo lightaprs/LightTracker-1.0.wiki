@@ -68,3 +68,4 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 Final payload ready to launch:
 
 ![image](https://user-images.githubusercontent.com/48382675/135754148-8be7a6b1-d783-4bde-aaed-d4e67c7b3fe4.png)
+![image](https://user-images.githubusercontent.com/48382675/136654265-e96c9f68-cdc4-436e-b7f0-3f7390cef5f6.png)
