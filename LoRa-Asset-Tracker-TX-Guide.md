@@ -9,7 +9,7 @@ For example if you live in US, you might want to change:
 * LoRa Frequency (default is for Europe)
 * LoRa Output Power (default is for Europe)
 
-Also if you change any parameters regarding LoRa (frequency, bandwith, spreading factor, etc.) in this "lora-asset-tracker-**tx**.ino" sketch file, you should change these parameters in "lora-asset-tracker-**rx**.ino" sketch file too. Otherwise they can not communicate.
+Also if you change any parameters regarding LoRa (frequency, bandwidth, spreading factor, etc.) in this "lora-asset-tracker-**tx**.ino" sketch file, you should change these parameters in "lora-asset-tracker-**rx**.ino" sketch file too. Otherwise they can not communicate.
 
 ![image](https://user-images.githubusercontent.com/48382675/136457363-252586b9-8d41-41ca-9ab4-9c2bd4515e29.png)
 
