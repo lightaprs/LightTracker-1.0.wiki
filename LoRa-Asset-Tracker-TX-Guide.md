@@ -5,6 +5,7 @@ If you don't (or can't) want to use LoRaWAN networks, you can use your device as
 But before uploading "lora-asset-tracker-**tx**.ino" sketch file to your device, you should check following parameters and update if necessary.
 
 For example if you live in US, you might want to change:
+* Tracker is Airborne? (default is false)
 * Measurement System (default is Metric)
 * LoRa Frequency (default is for Europe)
 * LoRa Output Power (default is for Europe)
