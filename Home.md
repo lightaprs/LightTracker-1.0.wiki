@@ -15,3 +15,4 @@
 ### Guides for Sketch Files
 
 * **[LoRa Asset Tracker TX Guide](https://github.com/lightaprs/LightTracker-1.0/wiki/LoRa-Asset-Tracker-TX-Guide)**
+* **[LoRa Asset Tracker RX Guide](https://github.com/lightaprs/LightTracker-1.0/wiki/LoRa-Asset-Tracker-RX-Guide)**
