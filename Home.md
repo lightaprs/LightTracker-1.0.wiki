@@ -18,3 +18,4 @@
 * **[LoRa Asset Tracker RX Guide](https://github.com/lightaprs/LightTracker-1.0/wiki/LoRa-Asset-Tracker-RX-Guide)**
 * **[LoRaWAN OTAA Asset Tracker Guide](https://github.com/lightaprs/LightTracker-1.0/wiki/LoRaWAN-OTAA-Asset-Tracker-Guide)**
 * **[LoRaWAN OTAA Pico Balloon Tracker Guide](https://github.com/lightaprs/LightTracker-1.0/wiki/LoRaWAN-OTAA-Pico-Balloon-Tracker-Guide)**
+* **[Helium Mapper Guide](https://github.com/lightaprs/LightTracker-1.0/wiki/Helium-Mapper-Guide)**
