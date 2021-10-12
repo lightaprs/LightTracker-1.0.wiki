@@ -18,9 +18,14 @@ So all you need to make an integration to send all your device data to Cayenne i
 
 ![image](https://user-images.githubusercontent.com/48382675/129473128-93b0efdb-8bb1-489e-8d70-c6a5b6dbecc3.png)
 
-**3)** Then select "Device/Widget" from dropdown menu.
+**3)** Then select "Device/Widget" from dropdown menu 
 
 ![image](https://user-images.githubusercontent.com/48382675/129473273-a64021d3-7bd0-42c9-b625-f4ae384666b3.png)
+
+or if this is your first visit, select LoRa:
+
+![image](https://user-images.githubusercontent.com/48382675/136932007-b306bc9a-eb65-4338-b92b-84d6612253fe.png)
+
 
 **4)** You'll see new menu opened from the side, first select "LoRa" and then "Helium".
 
