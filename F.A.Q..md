@@ -86,3 +86,7 @@ If you attach an OLED display to receiver (RX) you can display trackers data on 
 Also check out the I2C pin order of the 0.96" Oled Display Modules before purchasing. Pin should be in VCC, GND, SCL and SDA order as follows. Should no start with GND.
 
 ![image](https://user-images.githubusercontent.com/48382675/135905307-4e3dacfc-2f86-4bcd-92db-b83c027ece9c.png) 
+
+## Support
+
+If you have any questions or need supoort, please contact support@lightaprs.com
